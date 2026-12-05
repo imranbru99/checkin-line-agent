@@ -4,6 +4,8 @@ Day Word is a linen desk for a one-word day log. A person saves one mood word an
 
 This is a day book. It is not a clinic and it does not score a mood. If a sentence needs urgent help, that sentence is not written to the note table, not shown, and not included in the CSV. The screen then shows a short support notice and nothing from the sentence.
 
+Website: https://imrandev.bd
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs password hashes, and jose HS256 sessions in an httpOnly cookie. Roles are ADMIN, STAFF, and USER. There is no Redis, email delivery, checkout, file upload, or live model.
