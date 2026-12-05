@@ -6,6 +6,18 @@ This is a day book. It is not a clinic and it does not score a mood. If a senten
 
 Website: https://imrandev.bd
 
+## Features
+
+- **Day line.** Each person keeps one date, one mood word, and one sentence. Future dates are refused. Duplicate dates are refused.
+- **DAY_WORD.** The job stores the mood word. The queue is visible to the house desk, and the same runner is npm run jobs.
+- **wordEnabled.** When the flag is off, DAY_WORD skips the write and records that the mood word was not stored.
+- **Week and calendar.** Seven days in a strip, and a month grid with the stored word in each cell that has one.
+- **Lexicon.** Stored words are counted. The chart on the house desk uses the same grouping, drawn as simple bars.
+- **CSV.** The download has two columns only: date and mood word. Sentences are not included.
+- **Roles.** Admin, staff, and member. Staff can run the book. Staff cannot edit roles or delete people.
+- **Journal.** The public journal is a real set of notes about keeping a one-word day log. The house desk can edit posts.
+- **Notices.** When a mood word is stored, the person can receive an in-app notice. Nothing is emailed.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs password hashes, and jose HS256 sessions in an httpOnly cookie. Roles are ADMIN, STAFF, and USER. There is no Redis, email delivery, checkout, file upload, or live model.
